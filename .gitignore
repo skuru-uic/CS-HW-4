@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Specific
+src/__pycache__/
+
+# Virtual env
+venv/
+.env/
+
+# Misc
+.DS_Store
+
+# Large data file and models
+data/raw/
+models/
