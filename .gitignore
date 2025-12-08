@@ -3,9 +3,6 @@ __pycache__/
 **/__pycache__/
 *.pyc
 
-# Specific
-src/__pycache__/
-
 # Virtual env
 venv/
 .env/
